@@ -1,0 +1,12 @@
+// Answers run from most common to rarest. Add more to make the game fairer.
+module.exports = [
+["A fruit","apple,banana,mango,orange,grape,strawberry,watermelon,pineapple,papaya,guava,kiwi,peach,pear,cherry,pomegranate,lychee,fig,apricot,plum,jackfruit,dragon fruit,tamarind,persimmon,mulberry,starfruit,durian,jamun,kumquat,rambutan,mangosteen"],
+["A country in Africa","egypt,south africa,nigeria,kenya,morocco,ghana,ethiopia,tanzania,uganda,algeria,libya,sudan,somalia,zimbabwe,namibia,madagascar,cameroon,senegal,zambia,angola,botswana,rwanda,mali,tunisia,mozambique,malawi,niger,chad,gabon,togo,benin,mauritania,eritrea,burundi,lesotho,djibouti,eswatini,comoros"],
+["An animal that lives in the sea","shark,whale,fish,dolphin,octopus,jellyfish,crab,turtle,starfish,squid,seahorse,lobster,seal,eel,stingray,shrimp,clam,oyster,walrus,orca,swordfish,sea urchin,barracuda,manta ray,anglerfish,narwhal,manatee,cuttlefish,krill,nudibranch,sea cucumber"],
+["A musical instrument","guitar,piano,drums,violin,flute,trumpet,tabla,saxophone,harmonium,sitar,cello,harp,clarinet,ukulele,banjo,accordion,trombone,veena,harmonica,xylophone,tuba,oboe,mandolin,shehnai,bagpipes,sarod,bassoon,santoor,theremin,didgeridoo"],
+["A vegetable","potato,tomato,onion,carrot,cabbage,cauliflower,spinach,brinjal,peas,cucumber,capsicum,okra,broccoli,pumpkin,radish,beetroot,garlic,lettuce,corn,bottle gourd,bitter gourd,zucchini,turnip,mushroom,yam,drumstick,celery,leek,asparagus,artichoke,kohlrabi"],
+["A sport played with a ball","cricket,football,basketball,tennis,volleyball,baseball,golf,hockey,table tennis,rugby,handball,bowling,snooker,squash,softball,polo,water polo,netball,billiards,croquet,lacrosse,pickleball,hurling,padel,sepak takraw"],
+["A capital city in Europe","paris,london,rome,berlin,madrid,moscow,amsterdam,lisbon,vienna,athens,dublin,prague,oslo,stockholm,brussels,budapest,warsaw,copenhagen,helsinki,bern,belgrade,bucharest,sofia,zagreb,reykjavik,riga,vilnius,tallinn,ljubljana,bratislava,sarajevo,skopje,tirana,valletta,chisinau,podgorica,vaduz"],
+["A part of the human body","hand,head,leg,eye,nose,heart,ear,mouth,arm,foot,finger,brain,stomach,knee,liver,lung,kidney,elbow,shoulder,neck,ankle,wrist,spine,pancreas,spleen,tibia,cornea,larynx,appendix,femur,clavicle,uvula,philtrum"],
+["A programming language","python,java,c,javascript,c++,html,c#,php,ruby,swift,kotlin,go,rust,typescript,r,sql,dart,scala,perl,matlab,lua,haskell,assembly,fortran,cobol,julia,elixir,erlang,clojure,pascal,lisp,prolog,zig,ocaml"]
+];
